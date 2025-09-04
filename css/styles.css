@@ -1,0 +1,107 @@
+/* Estilos para o corpo da página */
+body {
+    /* Define a fonte principal do texto */
+    font-family: Arial, sans-serif;
+    /* Cor de fundo da página */
+    background: #f9f9f9
+}
+
+/* Estilos para o cabeçalho */
+header {
+    /* Centraliza o conteúdo do cabeçalho */
+    text-align: center;
+    /* Espaçamento abaixo do hearder */
+    margin-bottom: 20px;
+}
+
+/* Estilos para o container de fotografias */
+.container {
+    /*Define um layout de grade (grid) */
+    display: grid;
+    /*Cria 3 colunas com largura automática*/
+    grid-template-columns: repeat(3, auto);
+    /*  Espaçamento entre elementos do grid */
+    gap: 10px;
+    /*Centraliza as colunas dentro do container */
+    justify-content: center;
+}
+
+/*Estilos para cada item de fotografia*/
+.fotografia {
+    /* Adiciona uma sombra suave*/
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    /* Cor de fundo branca da fotografia*/
+    background: white;
+    /* Borda cinza clara em volta*/
+    border: 1px solid #ddd;
+    /* Deixa os cantos levemente arredondados*/
+    border-radius: 5px;
+    /*Espaçamento interno entre conteúdos e a borda */
+    padding: 10px;
+    /* Centraliza o texto dentro da fotografia*/
+    text-align: center;
+    /* Define uma largura fixa para cada fotografia*/
+    width: 200px;
+}
+
+/* Efeito ao passar o mouse sobre a fotografia*/
+.fotografia:hover {
+    /* Aumenta a imagem em 10% ao passar o mouse*/
+    transform: scale(1.1);
+    /* Animação suabe para o efeito de zoom*/
+    transition: transform 03s;
+}
+
+/* Estilos para a imagem dentro da fotografia*/
+.fotografia img {
+    /* Faz a imagem se ajustar ao tamanho ds div*/
+    max-width: 100%;
+    /* Arredonda os cantos da imagem*/
+    border-radius: 5px;
+    /* Espaçamento abaixo da imagem*/
+    margin-bottom: 10px;
+}
+
+/* Estilos para o título (h2) dentro da fotografia*/
+.fotografia h2 {
+    /* Espaçamento acima e abaixo do título*/
+    margin: 5px 0;
+    /*Tamanho da fonte do título*/
+    font-size: 16px;
+    /* Cor do texto (cinza escuro)*/
+    color:#333;
+}
+
+/* Estilo para o parágrafo (p) dentro da fotografia*/
+.fotografia p {
+    /* Tmanho da fonte do parágrafo*/
+    font-size: 12px;
+    /* Cor do texto (cinza médio) */
+    color: #555
+}
+
+/* Estilos para o rodapé da página*/
+footer {
+    /*Mnatém o rodapé fixo na tela*/
+    position: fixed;
+    /* Define a altura do rodapé*/
+    height: 20px;
+    /* Posiciona o rodapé no final da página*/
+    bottom: 0;
+    /* Posiciona o rodapé à esquerda*/
+    left: 0;
+    /* Faz o rodapé ocupar toda a largura da página*/
+    width: 100%;
+    /* Cor de fundo do rodapé (preto/cinza escuro*/
+    background: #222
+    /* Cor do texto do rodapé*/
+    color white;
+    /* Centraliza o texto no rodapé*/
+    padding-bottom: 25px;
+}
+
+/* Estilos para o conteúdo principal*/
+main {
+    /* Dá espaço extra no final para não "tampar" o conteúdo com o rodapé*/
+    margin-bottom: 60px;
+}
